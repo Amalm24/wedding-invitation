@@ -122,3 +122,9 @@ html[lang="ur"] .location-info{text-align:right}
 .hero h1 span{display:block;font-size:.55em;line-height:1;margin:2px 0}
 .hero h1 em{display:block;font-style:normal;color:var(--gold)}
 
+/* Keep each name on a single line */
+.hero h1{font-size:clamp(26px,4.1vw,50px)!important;letter-spacing:-.01em}
+.hero h1,.hero h1 em{white-space:nowrap}
+.hero-content{width:min(640px,92vw)}
+@media(max-width:760px){.hero h1{font-size:clamp(24px,7.6vw,42px)!important}}
+
