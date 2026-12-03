@@ -94,15 +94,6 @@ body.card-locked{overflow:hidden}
 .gate-language{position:relative;display:flex;align-items:center;gap:8px;margin-top:13px;color:#d8c899;font-size:7px;letter-spacing:.15em}
 .gate-language .language-select{border-color:#d3b87955;background-color:#112e27e8;padding-top:8px;padding-bottom:8px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-html[lang="hi"] body,html[lang="hi"] .card-gate{font-family:'Noto Sans Devanagari','DM Sans',sans-serif}
-html[lang="hi"] .language-select{font-family:'Noto Sans Devanagari','DM Sans',sans-serif}
-html[lang="hi"] .card-title,html[lang="hi"] .gate-caption,html[lang="hi"] .events h2,html[lang="hi"] .location h2,html[lang="hi"] .event h3,html[lang="hi"] footer p{font-family:'Noto Sans Devanagari','Playfair Display',serif;line-height:1.5}
-html[lang="ur"] body,html[lang="ur"] .card-gate{font-family:'Noto Nastaliq Urdu','DM Sans',sans-serif}
-html[lang="ur"] .language-select{font-family:'Noto Nastaliq Urdu','DM Sans',sans-serif}
-html[lang="ur"] .card-title,html[lang="ur"] .gate-caption,html[lang="ur"] .events h2,html[lang="ur"] .location h2,html[lang="ur"] .event h3,html[lang="ur"] footer p{font-family:'Noto Nastaliq Urdu','Playfair Display',serif;line-height:2.1}
-html[lang="ur"] .card-title{font-size:35px}
-html[lang="ur"] .overline,html[lang="ur"] .section-label,html[lang="ur"] .event-type,html[lang="ur"] .source,html[lang="ur"] .calendar-link,html[lang="ur"] .directions,html[lang="ur"] .coordinates,html[lang="ur"] .map-label{letter-spacing:0}
-html[lang="ur"] .location-info{text-align:right}
 @media(max-width:520px){.topbar-actions{gap:6px}.language-select{min-width:83px;padding-left:9px;padding-right:25px;background-position:right 9px center}.music{gap:6px}}
 .topbar{position:fixed;z-index:8}
 .card-gate.is-gone{pointer-events:none}
@@ -154,6 +145,73 @@ html[lang="ur"] .location-info{text-align:right}
 
   .card-base {
     overflow: visible;
+  }
+}
+
+
+/* Malayalam-only mobile improvements */
+@media (max-width: 760px) {
+
+  html[lang="ml"],
+  html[lang="ml"] body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
+  html[lang="ml"] body {
+    font-family: 'Noto Sans Malayalam', 'DM Sans', sans-serif;
+  }
+
+  /* Prevent long Malayalam headings from widening the page */
+  html[lang="ml"] .section h2,
+  html[lang="ml"] .hero h1,
+  html[lang="ml"] .location-info h3,
+  html[lang="ml"] .event h3,
+  html[lang="ml"] .card-title {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    line-height: 1.45;
+  }
+
+  html[lang="ml"] .events h2,
+  html[lang="ml"] .location h2 {
+    font-size: clamp(25px, 7vw, 38px);
+  }
+
+  /* Improve small Malayalam labels and supporting text */
+  html[lang="ml"] .overline,
+  html[lang="ml"] .section-label,
+  html[lang="ml"] .event-type,
+  html[lang="ml"] .source {
+    font-size: 10px;
+    letter-spacing: 0;
+    line-height: 1.7;
+  }
+
+  html[lang="ml"] .location-info > p,
+  html[lang="ml"] .translation,
+  html[lang="ml"] .gate-caption {
+    font-size: 16px;
+    line-height: 1.9;
+  }
+
+  html[lang="ml"] .scroll-cta,
+  html[lang="ml"] .directions,
+  html[lang="ml"] .calendar-link {
+    font-size: 11px;
+    letter-spacing: 0;
+    line-height: 1.7;
+    white-space: normal;
+    text-align: center;
+  }
+
+  /* Keep the fixed header readable while scrolling */
+  html[lang="ml"] .topbar {
+    background: rgba(16, 30, 27, .96);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    z-index: 8;
   }
 }
 
