@@ -215,3 +215,15 @@ body.card-locked{overflow:hidden}
   }
 }
 
+@media (max-width: 520px) {
+  html[lang="ml"] #gateCaption {
+    font-size: 12px !important;
+    white-space: nowrap;
+  }
+
+  html[lang="ml"] #locationHeading {
+    font-size: 14px !important;
+    white-space: nowrap;
+  }
+}
+
