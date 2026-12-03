@@ -80,7 +80,7 @@
 @keyframes card-open{0%{transform:translateY(0) scale(1)}45%{transform:translateY(-9px) scale(1.025)}100%{transform:translateY(-25px) scale(1.08);opacity:0}}
 @keyframes tap-pulse{0%,100%{opacity:.55;letter-spacing:.18em}50%{opacity:1;letter-spacing:.23em}}
 @keyframes gate-fade{to{opacity:0;transform:translateY(8px)}}
-@media(max-width:520px){.invitation-card{width:min(330px,82vw);height:min(480px,62vh);min-height:370px}.card-base{padding-top:29px}.card-title{margin-top:26px}.card-bismillah{font-size:16px}.card-gate{gap:19px}}
+@media(max-width:520px){.invitation-card{width:min(330px,82vw);height:min(480px,62vh);min-height:370px}.card-base{padding-top:29px}.card-title{margin-top:35px}.card-bismillah{font-size:16px}.card-gate{gap:19px}}
 @media(prefers-reduced-motion:reduce){.invitation-card{animation:none}.card-gate,.card-flap,.card-shadow{transition-duration:.01ms!important}.card-motif,.card-tap,.card-tap span{animation:none!important}}
 body.card-locked{overflow:hidden}
 
@@ -106,7 +106,7 @@ html[lang="ur"] .location-info{text-align:right}
 @media(max-width:520px){.topbar-actions{gap:6px}.language-select{min-width:83px;padding-left:9px;padding-right:25px;background-position:right 9px center}.music{gap:6px}}
 .topbar{position:fixed;z-index:8}
 .card-gate.is-gone{pointer-events:none}
-.card-tap{position:relative;z-index:1;margin-top:17px;margin-bottom:0;padding:8px 12px;border:1px solid #d3b8794d;background:#102d2750}.card-title{margin-top:19px}@media(max-width:520px){.card-title{margin-top:14px}.card-tap{margin-top:12px;padding:7px 10px}}
+.card-tap{position:relative;z-index:1;margin-top:17px;margin-bottom:0;padding:8px 12px;border:1px solid #d3b8794d;background:#102d2750}.card-title{margin-top:19px}@media(max-width:520px){.card-title{margin-top:35px}.card-tap{margin-top:12px;padding:7px 10px}}
 .card-flap{transition-duration:2.5s;transition-timing-function:cubic-bezier(.18,.72,.18,1)}.card-gate.is-opening .invitation-card{animation:card-open 2.65s .15s cubic-bezier(.2,.72,.2,1) both}.hand-icon{display:inline-block!important;font-size:20px!important;line-height:1!important;animation:hand-tap 1.25s ease-in-out infinite!important;transform-origin:50% 80%}.card-tap{gap:9px}.invitation-card{cursor:pointer}@keyframes hand-tap{0%,100%{transform:translateY(0) scale(1)}35%{transform:translateY(5px) scale(.92)}55%{transform:translateY(-2px) scale(1.04)}}@media(prefers-reduced-motion:reduce){.card-flap{transition-duration:.01ms!important}.card-gate.is-opening .invitation-card{animation-duration:.01ms!important;animation-delay:0ms!important}.hand-icon{animation:none!important}}
 
 /* Gold sparkle pointer and short-lived glints follow mouse and touch movement. */
