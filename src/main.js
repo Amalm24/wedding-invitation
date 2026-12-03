@@ -220,7 +220,7 @@ addEventListener('resize', () => {
   renderer.setPixelRatio(Math.min(devicePixelRatio, 1.8));
 });
 
-const target = new Date('2027-01-17T12:00:00+05:30').getTime();
+const target = new Date('2027-01-06T11:00:00+05:30').getTime();
 const pad = (n) => String(n).padStart(2, '0');
 const count = (n) => new Intl.NumberFormat(document.documentElement.lang === 'ur' ? 'ur-PK' : document.documentElement.lang === 'hi' ? 'hi-IN' : 'en-US').format(n);
 function updateCountdown() {
