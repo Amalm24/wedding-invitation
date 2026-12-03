@@ -136,3 +136,19 @@ html[lang="ur"] .location-info{text-align:right}
 .date,.date small,.countdown strong,.time{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 .date small{font-size:inherit;letter-spacing:0}
 
+@media (max-width: 600px) {
+  .hero {
+    min-height: 100svh;
+    height: auto;
+    overflow: visible;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .hero h1 {
+    max-width: 100%;
+    overflow-wrap: break-word;
+    font-size: clamp(2rem, 9vw, 3.5rem);
+    line-height: 1.15;
+  }
+}
