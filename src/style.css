@@ -141,14 +141,23 @@ html[lang="ur"] .location-info{text-align:right}
     min-height: 100svh;
     height: auto;
     overflow: visible;
-    padding-left: 20px;
-    padding-right: 20px;
+    padding: 110px 20px 70px;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero h1,
+  .hero h1 em {
+    white-space: normal !important;
+    overflow-wrap: anywhere;
   }
 
   .hero h1 {
-    max-width: 100%;
-    overflow-wrap: break-word;
-    font-size: clamp(2rem, 9vw, 3.5rem);
-    line-height: 1.15;
+    font-size: clamp(26px, 8vw, 38px) !important;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
   }
 }
