@@ -127,4 +127,6 @@ html[lang="ur"] .location-info{text-align:right}
 .hero h1,.hero h1 em{white-space:nowrap}
 .hero-content{width:min(640px,92vw)}
 @media(max-width:760px){.hero h1{font-size:clamp(24px,7.6vw,42px)!important}}
+.date,.date small,.countdown strong,.time{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.date small{font-size:inherit;letter-spacing:0}
 
