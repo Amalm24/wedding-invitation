@@ -227,3 +227,5 @@ body.card-locked{overflow:hidden}
   }
 }
 
+/* Music removed */
+#music{display:none!important}
