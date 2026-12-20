@@ -234,7 +234,7 @@ function updateCountdown() {
 updateCountdown(); setInterval(updateCountdown, 1000);
 
 const audio = document.querySelector('#naatAudio');
-audio.src = naatUrl;
+//audio.src = naatUrl;
 function setLanguage(language) {
   const lang = translations[language] ? language : 'en';
   const copy = translations[lang];
